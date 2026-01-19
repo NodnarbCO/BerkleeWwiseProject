@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{B50F6C7F-ACD4-400F-AF59-F7F1F1F0F1A7}" SchemaVersion="110">
+	<Events>
+		<WorkUnit Name="Examples" ID="{B50F6C7F-ACD4-400F-AF59-F7F1F1F0F1A7}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="Examples" ID="{05B088E3-6336-4088-BEAC-A4F8A015FE8E}" ShortID="722497857">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="9"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="Example_OneShot" ID="{C479B9C6-D431-4F20-BD7F-73269FB4A8E4}">
+							<ChildrenList>
+								<Action Name="" ID="{2FE06B4F-8CDB-4D12-94F4-5B63FF5F65EC}" ShortID="376247461">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList/>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Example_SwitchState" ID="{30AB442B-665D-4A73-856F-CC1080CC283E}">
+							<ChildrenList>
+								<Action Name="" ID="{99B2FA01-0364-4B4D-B151-8C5F9D717EA5}" ShortID="102143573">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList/>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Example_StartMusic" ID="{FE2648AC-A91F-4A32-B086-F4B76E9AE436}">
+							<ChildrenList>
+								<Action Name="" ID="{3DEF81AE-77B9-409B-8703-F95101A0F67B}" ShortID="231987894">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList/>
+								</Action>
+								<Action Name="" ID="{105BEB69-8ED2-4E60-A9E4-803B3A51CE7A}" ShortID="245720775">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList/>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

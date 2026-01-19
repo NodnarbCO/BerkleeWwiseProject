@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Mac" BasePlatform="Mac" SchemaVersion="16" SoundBankVersion="145">
+	<RootPaths>
+		<ProjectRoot>../../../../../Wwise Project 03 Template/</ProjectRoot>
+		<SourceFilesRoot>../../../../../Wwise Project 03 Template/.cache/Mac/</SourceFilesRoot>
+		<SoundBanksRoot>.</SoundBanksRoot>
+		<ExternalSourcesInputFile></ExternalSourcesInputFile>
+		<ExternalSourcesOutputRoot>../../../../../Wwise Project 03 Template/GeneratedSoundBanks/Mac</ExternalSourcesOutputRoot>
+	</RootPaths>
+	<DialogueEvents/>
+	<SoundBanks>
+		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{920617CE-D552-6B5C-8220-6686CFB195B0}">
+			<ShortName>Init</ShortName>
+			<Path>Init.bnk</Path>
+			<Plugins>
+				<AudioDevices>
+					<Plugin Id="2317455096" Name="No_Output" LibName="No Output" LibId="11862023"/>
+					<Plugin Id="3859886410" Name="System" LibName="System" LibId="11403271"/>
+				</AudioDevices>
+			</Plugins>
+			<Busses>
+				<Bus Id="805203703" Name="Master Secondary Bus"/>
+				<Bus Id="3803692087" Name="Master Audio Bus"/>
+			</Busses>
+			<GameParameters>
+				<GameParameter Id="215992295" Name="player_health"/>
+				<GameParameter Id="1196948129" Name="number_of_enemies_within_range"/>
+				<GameParameter Id="2398231425" Name="score"/>
+				<GameParameter Id="2416641186" Name="time_remaining_percentage"/>
+			</GameParameters>
+			<StateGroups>
+				<StateGroup Id="766723505" Name="game_state">
+					<States>
+						<State Id="89505537" Name="gameplay"/>
+						<State Id="221232726" Name="lose"/>
+						<State Id="748895195" Name="None"/>
+						<State Id="979765101" Name="win"/>
+						<State Id="2607556080" Name="menu"/>
+					</States>
+				</StateGroup>
+			</StateGroups>
+			<SwitchGroups>
+				<SwitchGroup Id="1369033959" Name="gameplay_time">
+					<GameParameterRef Id="2416641186"/>
+					<Switches>
+						<Switch Id="37738130" Name="beginning"/>
+						<Switch Id="529726532" Name="end"/>
+						<Switch Id="1026627430" Name="middle"/>
+					</Switches>
+				</SwitchGroup>
+			</SwitchGroups>
+		</SoundBank>
+		<SoundBank Id="3626155605" Type="User" Language="SFX" Hash="{C4B6DAF8-4E43-2983-DA73-36C5D82340B9}">
+			<ShortName>Game_SoundBank</ShortName>
+			<Path>Game_SoundBank.bnk</Path>
+			<Media>
+				<File Id="146275263" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music1b.wav</ShortName>
+					<CachePath>SFX/Music1b_775CB38D.wem</CachePath>
+				</File>
+				<File Id="151369776" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music1a.wav</ShortName>
+					<CachePath>SFX/Music1a_775CB38D.wem</CachePath>
+				</File>
+				<File Id="202466028" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>ZomBear Death.wav</ShortName>
+					<CachePath>SFX/ZomBear Death_2E8BFB8F.wem</CachePath>
+				</File>
+				<File Id="211788189" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>ZomBunny Death.wav</ShortName>
+					<CachePath>SFX/ZomBunny Death_2E8BFB8F.wem</CachePath>
+				</File>
+				<File Id="270964483" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Lose-music.wav</ShortName>
+					<CachePath>SFX/Lose-music_775CB38D.wem</CachePath>
+				</File>
+				<File Id="331690443" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Win-music.wav</ShortName>
+					<CachePath>SFX/Win-music_775CB38D.wem</CachePath>
+				</File>
+				<File Id="385232141" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music1c.wav</ShortName>
+					<CachePath>SFX/Music1c_775CB38D.wem</CachePath>
+				</File>
+				<File Id="413562486" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>ZomBearDamage.wav</ShortName>
+					<CachePath>SFX/ZomBearDamage_2E8BFB8F.wem</CachePath>
+				</File>
+				<File Id="502907575" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Player Hurt.wav</ShortName>
+					<CachePath>SFX/Player Hurt_2E8BFB8F.wem</CachePath>
+				</File>
+				<File Id="519712255" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Hellephant Hurt.wav</ShortName>
+					<CachePath>SFX/Hellephant Hurt_2E8BFB8F.wem</CachePath>
+				</File>
+				<File Id="561953963" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>PlayerWandCast.wav</ShortName>
+					<CachePath>SFX/PlayerWandCast_2E8BFB8F.wem</CachePath>
+				</File>
+				<File Id="617366244" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>ZomBunnyDamage.wav</ShortName>
+					<CachePath>SFX/ZomBunnyDamage_2E8BFB8F.wem</CachePath>
+				</File>
+				<File Id="713025655" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Player Death.wav</ShortName>
+					<CachePath>SFX/Player Death_2E8BFB8F.wem</CachePath>
+				</File>
+				<File Id="807646097" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Menu-music.wav</ShortName>
+					<CachePath>SFX/Menu-music_775CB38D.wem</CachePath>
+				</File>
+			</Media>
+			<Events>
+				<Event Id="2275179450" Name="GameplayMusic">
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="766723505" Id="89505537" Name="gameplay"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="3297651250" Name="HelephantDeath">
+					<MediaRefs>
+						<MediaRef Id="519712255"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1214209415" Name="HelephantHurt">
+					<MediaRefs>
+						<MediaRef Id="519712255"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2543741866" Name="LoseEvent">
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="766723505" Id="221232726" Name="lose"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="679636833" Name="MenuMusic">
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="766723505" Id="2607556080" Name="menu"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="2304862015" Name="MusicLoader">
+					<SwitchContainers>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="766723505" Id="89505537"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="Switch" GroupId="1369033959" Id="37738130"/>
+									<MediaRefs>
+										<MediaRef Id="151369776"/>
+									</MediaRefs>
+								</SwitchContainer>
+								<SwitchContainer>
+									<SwitchValue GroupType="Switch" GroupId="1369033959" Id="529726532"/>
+									<MediaRefs>
+										<MediaRef Id="385232141"/>
+									</MediaRefs>
+								</SwitchContainer>
+								<SwitchContainer>
+									<SwitchValue GroupType="Switch" GroupId="1369033959" Id="1026627430"/>
+									<MediaRefs>
+										<MediaRef Id="146275263"/>
+									</MediaRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="766723505" Id="2607556080"/>
+							<MediaRefs>
+								<MediaRef Id="807646097"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="766723505" Id="221232726"/>
+							<MediaRefs>
+								<MediaRef Id="270964483"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="766723505" Id="979765101"/>
+							<MediaRefs>
+								<MediaRef Id="331690443"/>
+							</MediaRefs>
+						</SwitchContainer>
+					</SwitchContainers>
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="766723505" Id="2607556080" Name="menu"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="1656947812" Name="PlayerDeath">
+					<MediaRefs>
+						<MediaRef Id="713025655"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="3537581393" Name="PlayerHurt">
+					<MediaRefs>
+						<MediaRef Id="502907575"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2538918815" Name="PlayerShoot">
+					<MediaRefs>
+						<MediaRef Id="561953963"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2151630775" Name="WinEvent">
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="766723505" Id="979765101" Name="win"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="68110599" Name="ZombearDeath">
+					<MediaRefs>
+						<MediaRef Id="202466028"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2182955296" Name="ZombearHurt">
+					<MediaRefs>
+						<MediaRef Id="413562486"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="4235494571" Name="ZombunnyDeath">
+					<MediaRefs>
+						<MediaRef Id="211788189"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="4251997764" Name="ZombunnyHurt">
+					<MediaRefs>
+						<MediaRef Id="617366244"/>
+					</MediaRefs>
+				</Event>
+			</Events>
+			<GameParameters>
+				<GameParameter Id="2416641186" Name="time_remaining_percentage"/>
+			</GameParameters>
+			<StateGroups>
+				<StateGroup Id="766723505" Name="game_state">
+					<States>
+						<State Id="89505537" Name="gameplay"/>
+						<State Id="221232726" Name="lose"/>
+						<State Id="748895195" Name="None"/>
+						<State Id="979765101" Name="win"/>
+						<State Id="2607556080" Name="menu"/>
+					</States>
+				</StateGroup>
+			</StateGroups>
+			<SwitchGroups>
+				<SwitchGroup Id="1369033959" Name="gameplay_time">
+					<GameParameterRef Id="2416641186"/>
+					<Switches>
+						<Switch Id="37738130" Name="beginning"/>
+						<Switch Id="529726532" Name="end"/>
+						<Switch Id="1026627430" Name="middle"/>
+					</Switches>
+				</SwitchGroup>
+			</SwitchGroups>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{3D6BFDE3-395B-24A2-491C-5035CC371599}</FileHash>
+</SoundBanksInfo>
