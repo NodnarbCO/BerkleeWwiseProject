@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: AkWwiseProjectData
   m_EditorClassIdentifier: 
   AcousticTextureWwu:
-  - PhysicalPath: Virtual Acoustics/Default Work Unit.wwu
+  - PhysicalPath: Virtual Acoustics\Default Work Unit.wwu
     PathAndIcons:
     - ElementName: Virtual Acoustics
       ObjectType: 5
@@ -21,13 +21,13 @@ MonoBehaviour:
     - ElementName: Default Work Unit
       ObjectType: 12
       guid: 9df627a497e6054e96a8fbdae375caee
-    ParentPath: Virtual Acoustics/Default Work Unit
+    ParentPath: Virtual Acoustics\Default Work Unit
     guid: 9df627a497e6054e96a8fbdae375caee
     GuidInternal: 
-    m_lastTime: -8585139796174775808
+    m_lastTime: -8584327531929996026
     List: []
   AuxBusWwu:
-  - PhysicalPath: Master-Mixer Hierarchy/Default Work Unit.wwu
+  - PhysicalPath: Master-Mixer Hierarchy\Default Work Unit.wwu
     PathAndIcons:
     - ElementName: Master-Mixer Hierarchy
       ObjectType: 5
@@ -35,10 +35,10 @@ MonoBehaviour:
     - ElementName: Default Work Unit
       ObjectType: 12
       guid: a7d0d237af5a614faf167513dfd126ca
-    ParentPath: Master-Mixer Hierarchy/Default Work Unit
+    ParentPath: Master-Mixer Hierarchy\Default Work Unit
     guid: a7d0d237af5a614faf167513dfd126ca
     GuidInternal: 
-    m_lastTime: -8584813181704775808
+    m_lastTime: -8584327531928536699
     List:
     - name: Master Audio Bus
       guid: d8a41415a61d2a41a17e75ca0c2149f3
@@ -53,7 +53,7 @@ MonoBehaviour:
       - ElementName: Master Audio Bus
         ObjectType: 2
         guid: d8a41415a61d2a41a17e75ca0c2149f3
-      Path: Master-Mixer Hierarchy/Default Work Unit/Master Audio Bus
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus
     - name: Master Secondary Bus
       guid: 7ebce0d23f7bfe4fa670fae02761b631
       id: 805203703
@@ -67,9 +67,9 @@ MonoBehaviour:
       - ElementName: Master Secondary Bus
         ObjectType: 2
         guid: 7ebce0d23f7bfe4fa670fae02761b631
-      Path: Master-Mixer Hierarchy/Default Work Unit/Master Secondary Bus
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Secondary Bus
   BankWwu:
-  - PhysicalPath: SoundBanks/Default Work Unit.wwu
+  - PhysicalPath: SoundBanks\Default Work Unit.wwu
     PathAndIcons:
     - ElementName: SoundBanks
       ObjectType: 5
@@ -77,10 +77,10 @@ MonoBehaviour:
     - ElementName: Default Work Unit
       ObjectType: 12
       guid: b6d14bbd1cde514d81c3a0f936218495
-    ParentPath: SoundBanks/Default Work Unit
+    ParentPath: SoundBanks\Default Work Unit
     guid: b6d14bbd1cde514d81c3a0f936218495
     GuidInternal: 
-    m_lastTime: -8584540125484892942
+    m_lastTime: -8584327531928035644
     List:
     - name: Game_SoundBank
       guid: 671556109adfdb41a345ddaae03ca4d8
@@ -95,9 +95,9 @@ MonoBehaviour:
       - ElementName: Game_SoundBank
         ObjectType: 7
         guid: 671556109adfdb41a345ddaae03ca4d8
-      Path: SoundBanks/Default Work Unit/Game_SoundBank
+      Path: SoundBanks\Default Work Unit\Game_SoundBank
   EventWwu:
-  - PhysicalPath: Events/Default Work Unit.wwu
+  - PhysicalPath: Events\Default Work Unit.wwu
     PathAndIcons:
     - ElementName: Events
       ObjectType: 5
@@ -105,12 +105,12 @@ MonoBehaviour:
     - ElementName: Default Work Unit
       ObjectType: 12
       guid: 900fe84b80dc294c8cfbc7ec85f8672b
-    ParentPath: Events/Default Work Unit
+    ParentPath: Events\Default Work Unit
     guid: 900fe84b80dc294c8cfbc7ec85f8672b
     GuidInternal: 
-    m_lastTime: -8584540076271343231
+    m_lastTime: -8584327531928144126
     List: []
-  - PhysicalPath: Events/Examples.wwu
+  - PhysicalPath: Events\Examples.wwu
     PathAndIcons:
     - ElementName: Events
       ObjectType: 5
@@ -118,10 +118,10 @@ MonoBehaviour:
     - ElementName: Examples
       ObjectType: 12
       guid: 7f6c0fb5d4ac0f40af59f7f1f1f0f1a7
-    ParentPath: Events/Examples
+    ParentPath: Events\Examples
     guid: 7f6c0fb5d4ac0f40af59f7f1f1f0f1a7
     GuidInternal: 
-    m_lastTime: -8584540125484917214
+    m_lastTime: -8584327531928104093
     List:
     - name: Example_OneShot
       guid: c6b979c431d4204fbd7f73269fb4a8e4
@@ -139,7 +139,7 @@ MonoBehaviour:
       - ElementName: Example_OneShot
         ObjectType: 3
         guid: c6b979c431d4204fbd7f73269fb4a8e4
-      Path: Events/Examples/Examples/Example_OneShot
+      Path: Events\Examples\Examples\Example_OneShot
       maxAttenuation: 0
       maxDuration: -1
       minDuration: -1
@@ -159,7 +159,7 @@ MonoBehaviour:
       - ElementName: Example_StartMusic
         ObjectType: 3
         guid: ac4826fe1fa9324ab086f4b76e9ae436
-      Path: Events/Examples/Examples/Example_StartMusic
+      Path: Events\Examples\Examples\Example_StartMusic
       maxAttenuation: 0
       maxDuration: -1
       minDuration: -1
@@ -179,7 +179,7 @@ MonoBehaviour:
       - ElementName: Example_SwitchState
         ObjectType: 3
         guid: 2b44ab305d66734a856fcc1080cc283e
-      Path: Events/Examples/Examples/Example_SwitchState
+      Path: Events\Examples\Examples\Example_SwitchState
       maxAttenuation: 0
       maxDuration: -1
       minDuration: -1
@@ -196,12 +196,12 @@ MonoBehaviour:
       - ElementName: Examples
         ObjectType: 4
         guid: e388b00536638840beaca4f8a015fe8e
-      Path: Events/Examples/Examples
+      Path: Events\Examples\Examples
       maxAttenuation: 0
       maxDuration: -1
       minDuration: -1
   RtpcWwu:
-  - PhysicalPath: Game Parameters/Default Work Unit.wwu
+  - PhysicalPath: Game Parameters\Default Work Unit.wwu
     PathAndIcons:
     - ElementName: Game Parameters
       ObjectType: 5
@@ -209,10 +209,10 @@ MonoBehaviour:
     - ElementName: Default Work Unit
       ObjectType: 12
       guid: 2aff247c89434f469fd4a3e2ad9df31d
-    ParentPath: Game Parameters/Default Work Unit
+    ParentPath: Game Parameters\Default Work Unit
     guid: 2aff247c89434f469fd4a3e2ad9df31d
     GuidInternal: 
-    m_lastTime: -8584817147454775808
+    m_lastTime: -8584327531929053862
     List:
     - name: number_of_enemies_within_range
       guid: 09af3e8bdd346049bbdd334b94a96518
@@ -227,7 +227,7 @@ MonoBehaviour:
       - ElementName: number_of_enemies_within_range
         ObjectType: 13
         guid: 09af3e8bdd346049bbdd334b94a96518
-      Path: Game Parameters/Default Work Unit/number_of_enemies_within_range
+      Path: Game Parameters\Default Work Unit\number_of_enemies_within_range
     - name: player_health
       guid: d8dd1ad12bf12343b5f31144a29ef509
       id: 215992295
@@ -241,7 +241,7 @@ MonoBehaviour:
       - ElementName: player_health
         ObjectType: 13
         guid: d8dd1ad12bf12343b5f31144a29ef509
-      Path: Game Parameters/Default Work Unit/player_health
+      Path: Game Parameters\Default Work Unit\player_health
     - name: score
       guid: acdfa3df9f87e649a5baa6f45fb21eb2
       id: 2398231425
@@ -255,7 +255,7 @@ MonoBehaviour:
       - ElementName: score
         ObjectType: 13
         guid: acdfa3df9f87e649a5baa6f45fb21eb2
-      Path: Game Parameters/Default Work Unit/score
+      Path: Game Parameters\Default Work Unit\score
     - name: time_remaining_percentage
       guid: d3b0cd4ba47eaf49a211373d860ab7c0
       id: 2416641186
@@ -269,9 +269,9 @@ MonoBehaviour:
       - ElementName: time_remaining_percentage
         ObjectType: 13
         guid: d3b0cd4ba47eaf49a211373d860ab7c0
-      Path: Game Parameters/Default Work Unit/time_remaining_percentage
+      Path: Game Parameters\Default Work Unit\time_remaining_percentage
   StateWwu:
-  - PhysicalPath: States/Default Work Unit.wwu
+  - PhysicalPath: States\Default Work Unit.wwu
     PathAndIcons:
     - ElementName: States
       ObjectType: 5
@@ -279,10 +279,10 @@ MonoBehaviour:
     - ElementName: Default Work Unit
       ObjectType: 12
       guid: ffc76fca896db545827612da9147acad
-    ParentPath: States/Default Work Unit
+    ParentPath: States\Default Work Unit
     guid: ffc76fca896db545827612da9147acad
     GuidInternal: 
-    m_lastTime: -8584817147454775808
+    m_lastTime: -8584327531928614091
     List:
     - name: game_state
       guid: 6d0635417831984a97b027ce43ee61d9
@@ -297,7 +297,7 @@ MonoBehaviour:
       - ElementName: game_state
         ObjectType: 9
         guid: 6d0635417831984a97b027ce43ee61d9
-      Path: States/Default Work Unit/game_state
+      Path: States\Default Work Unit\game_state
       values:
       - name: gameplay
         guid: ef63fe9158c641459a38929536609065
@@ -383,7 +383,7 @@ MonoBehaviour:
       ValueIcons: []
       valuesInternal: []
   SwitchWwu:
-  - PhysicalPath: Switches/Default Work Unit.wwu
+  - PhysicalPath: Switches\Default Work Unit.wwu
     PathAndIcons:
     - ElementName: Switches
       ObjectType: 5
@@ -391,10 +391,10 @@ MonoBehaviour:
     - ElementName: Default Work Unit
       ObjectType: 12
       guid: 2b05c503e95fae428e3ffb9bee896882
-    ParentPath: Switches/Default Work Unit
+    ParentPath: Switches\Default Work Unit
     guid: 2b05c503e95fae428e3ffb9bee896882
     GuidInternal: 
-    m_lastTime: -8584817147454775808
+    m_lastTime: -8584327531935040525
     List:
     - name: gameplay_time
       guid: 56669f3654e35340b1d70706aa4910a9
@@ -409,7 +409,7 @@ MonoBehaviour:
       - ElementName: gameplay_time
         ObjectType: 11
         guid: 56669f3654e35340b1d70706aa4910a9
-      Path: Switches/Default Work Unit/gameplay_time
+      Path: Switches\Default Work Unit\gameplay_time
       values:
       - name: beginning
         guid: e1cad3a73c81ab439c446e6ed87211d0
@@ -463,7 +463,7 @@ MonoBehaviour:
       ValueIcons: []
       valuesInternal: []
   TriggerWwu:
-  - PhysicalPath: Triggers/Default Work Unit.wwu
+  - PhysicalPath: Triggers\Default Work Unit.wwu
     PathAndIcons:
     - ElementName: Triggers
       ObjectType: 5
@@ -471,10 +471,10 @@ MonoBehaviour:
     - ElementName: Default Work Unit
       ObjectType: 12
       guid: d2762ec9cb89304f8527fbe8f46bf91e
-    ParentPath: Triggers/Default Work Unit
+    ParentPath: Triggers\Default Work Unit
     guid: d2762ec9cb89304f8527fbe8f46bf91e
     GuidInternal: 
-    m_lastTime: -8585139796174775808
+    m_lastTime: -8584327531934861737
     List: []
   ExpandedFileSystemItemIds: 
   ExpandedWaapiItemIds: 01000000020000000300000006000000070000000800000009000000
