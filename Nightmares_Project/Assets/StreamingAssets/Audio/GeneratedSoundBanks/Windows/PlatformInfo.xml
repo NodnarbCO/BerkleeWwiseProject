@@ -2,8 +2,8 @@
 <PlatformInfo>
 	<Platform Name="Windows" BasePlatform="Windows" Generator="2022.1.4.8202"/>
 	<RootPaths>
-		<ProjectRoot>../../../../../Wwise Project 03 Template/</ProjectRoot>
-		<SourceFilesRoot>../../../../../Wwise Project 03 Template/.cache/Windows/</SourceFilesRoot>
+		<ProjectRoot>../../../../../Wwise Project 03 Template</ProjectRoot>
+		<SourceFilesRoot>../../../../../Wwise Project 03 Template/.cache/Windows</SourceFilesRoot>
 		<SoundBanksRoot>.</SoundBanksRoot>
 		<ExternalSourcesInputFile></ExternalSourcesInputFile>
 		<ExternalSourcesOutputRoot>../../../../../Wwise Project 03 Template/GeneratedSoundBanks/Windows</ExternalSourcesOutputRoot>
@@ -23,10 +23,10 @@
 		<GeneratePerBankMetadata>false</GeneratePerBankMetadata>
 		<UseSoundBankNames>true</UseSoundBankNames>
 		<AllowExceedingMaxSize>false</AllowExceedingMaxSize>
-		<MaxAttenuationInfo>false</MaxAttenuationInfo>
-		<EstimatedDurationInfo>false</EstimatedDurationInfo>
+		<MaxAttenuationInfo>true</MaxAttenuationInfo>
+		<EstimatedDurationInfo>true</EstimatedDurationInfo>
 		<PrintObjectGuid>false</PrintObjectGuid>
 		<PrintObjectPath>false</PrintObjectPath>
 	</Settings>
-	<FileHash>{5CFB8B8D-030F-6D1C-2417-D86E405E3374}</FileHash>
+	<FileHash>{8CA2706C-C546-F840-3DAC-0F3AA12C0F93}</FileHash>
 </PlatformInfo>

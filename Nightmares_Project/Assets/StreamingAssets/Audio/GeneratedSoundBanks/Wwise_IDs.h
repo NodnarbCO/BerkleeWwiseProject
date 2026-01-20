@@ -11,24 +11,6 @@
 
 namespace AK
 {
-    namespace EVENTS
-    {
-        static const AkUniqueID MX_GAME_LOSE = 2582767885U;
-        static const AkUniqueID MX_GAME_MUSIC = 1801831767U;
-        static const AkUniqueID MX_GAME_WIN = 1494251832U;
-        static const AkUniqueID MX_LOAD = 3209341821U;
-        static const AkUniqueID MX_MENU_MUSIC = 554004836U;
-        static const AkUniqueID SFX_HELLEPHANT_DEATH = 2261090919U;
-        static const AkUniqueID SFX_HELLEPHANT_HURT = 2894176512U;
-        static const AkUniqueID SFX_PLAYER_DEATH = 377645597U;
-        static const AkUniqueID SFX_PLAYER_HIT = 284022124U;
-        static const AkUniqueID SFX_PLAYER_SHOOT = 1299260858U;
-        static const AkUniqueID SFX_ZOMBEAR_DEATH = 4076065052U;
-        static const AkUniqueID SFX_ZOMBEAR_HURT = 2593995449U;
-        static const AkUniqueID SFX_ZOMBUNNY_DEATH = 516291168U;
-        static const AkUniqueID SFX_ZOMBUNNY_HURT = 4204451453U;
-    } // namespace EVENTS
-
     namespace STATES
     {
         namespace GAME_STATE
@@ -81,8 +63,6 @@ namespace AK
     {
         static const AkUniqueID MASTER_AUDIO_BUS = 3803692087U;
         static const AkUniqueID MASTER_SECONDARY_BUS = 805203703U;
-        static const AkUniqueID MUSIC = 3991942870U;
-        static const AkUniqueID SFX = 393239870U;
     } // namespace BUSSES
 
     namespace AUDIO_DEVICES

@@ -29,6 +29,17 @@
 						<CurrentSwitchRef Name="beginning" ID="{A7D3CAE1-813C-43AB-9C44-6E6ED87211D0}"/>
 					</CurrentSwitchList>
 				</SoundcasterSession>
+				<SoundcasterSession Name="UnitySoundcasterSession" ID="{63462E67-3DB0-41A5-A2C8-4E75CD88DD62}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="sfx_player_shoot" ID="{272A1219-101D-461B-B157-5CC30F6DA7BD}" WorkUnitID="{4BE80F90-DC80-4C29-8CFB-C7EC85F8672B}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true"/>
+					<CurrentStateList ShowAll="true"/>
+					<CurrentSwitchList ShowAll="true"/>
+				</SoundcasterSession>
 			</ChildrenList>
 		</WorkUnit>
 	</SoundcasterSessions>

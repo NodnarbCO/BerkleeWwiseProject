@@ -2,8 +2,8 @@
 <PlatformInfo>
 	<Platform Name="Mac" BasePlatform="Mac" Generator="2022.1.4.8202"/>
 	<RootPaths>
-		<ProjectRoot>../../../../../Wwise Project 03 Template/</ProjectRoot>
-		<SourceFilesRoot>../../../../../Wwise Project 03 Template/.cache/Mac/</SourceFilesRoot>
+		<ProjectRoot>../../../../../Wwise Project 03 Template</ProjectRoot>
+		<SourceFilesRoot>../../../../../Wwise Project 03 Template/.cache/Mac</SourceFilesRoot>
 		<SoundBanksRoot>.</SoundBanksRoot>
 		<ExternalSourcesInputFile></ExternalSourcesInputFile>
 		<ExternalSourcesOutputRoot>../../../../../Wwise Project 03 Template/GeneratedSoundBanks/Mac</ExternalSourcesOutputRoot>
@@ -23,10 +23,10 @@
 		<GeneratePerBankMetadata>false</GeneratePerBankMetadata>
 		<UseSoundBankNames>true</UseSoundBankNames>
 		<AllowExceedingMaxSize>false</AllowExceedingMaxSize>
-		<MaxAttenuationInfo>false</MaxAttenuationInfo>
-		<EstimatedDurationInfo>false</EstimatedDurationInfo>
+		<MaxAttenuationInfo>true</MaxAttenuationInfo>
+		<EstimatedDurationInfo>true</EstimatedDurationInfo>
 		<PrintObjectGuid>false</PrintObjectGuid>
 		<PrintObjectPath>false</PrintObjectPath>
 	</Settings>
-	<FileHash>{67F52162-6FB9-6C85-D5F8-B5AEA2A879B7}</FileHash>
+	<FileHash>{C473636D-6266-119F-2BD8-6DA6E56A9984}</FileHash>
 </PlatformInfo>

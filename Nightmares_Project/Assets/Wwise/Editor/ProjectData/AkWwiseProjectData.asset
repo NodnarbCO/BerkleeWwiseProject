@@ -108,8 +108,25 @@ MonoBehaviour:
     ParentPath: Events\Default Work Unit
     guid: 900fe84b80dc294c8cfbc7ec85f8672b
     GuidInternal: 
-    m_lastTime: -8584327531928144126
-    List: []
+    m_lastTime: -8584326619331020446
+    List:
+    - name: sfx_player_shoot
+      guid: 19122a271d101b46b1575cc30f6da7bd
+      id: 1299260858
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 900fe84b80dc294c8cfbc7ec85f8672b
+      - ElementName: sfx_player_shoot
+        ObjectType: 3
+        guid: 19122a271d101b46b1575cc30f6da7bd
+      Path: Events\Default Work Unit\sfx_player_shoot
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
   - PhysicalPath: Events\Examples.wwu
     PathAndIcons:
     - ElementName: Events
